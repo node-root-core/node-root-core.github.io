@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T19:07:45.838528Z",
+  "updated": "2026-12-04T09:55:42.660966Z",
   "services": {
     "Яндекс": "ok",
     "ВКонтакте": "ok",
@@ -11,7 +11,7 @@
     "Qwen": "down",
     "Grok": "ok",
     "GitHub": "ok",
-    "GitVerse": "down",
+    "GitVerse": "ok",
     "Hugging Face": "ok",
     "Cloudflare": "down",
     "Telegram": "ok",
