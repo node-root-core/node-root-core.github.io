@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-17T02:20:20.626779Z",
+  "updated": "2026-12-17T08:39:22.900329Z",
   "services": {
     "Яндекс": "ok",
     "ВКонтакте": "ok",
-    "Госуслуги": "ok",
-    "MAX": "down",
+    "Госуслуги": "down",
+    "MAX": "ok",
     "ChatGPT": "ok",
     "Gemini": "ok",
     "DeepSeek": "down",
